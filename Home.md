@@ -6,6 +6,6 @@ Main CompMS Home Page: [CompMS Home Page](http://compms.org/)
 
 Upcoming Activities:
 - Bioinformatics Hub at ASMS 2016
-- Bioinformatics Hub at World HUPO 2016 in Taipei
+- [HUPO 2016](https://github.com/CompMS/Overview/wiki/HUPO-2016)
 
 
