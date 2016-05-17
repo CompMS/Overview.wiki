@@ -1,0 +1,10 @@
+Welcome to the CompMS wiki!
+
+The Computational Mass Spectrometry initiative aims to bring together computational biology researchers, primarily in the domains of proteomics and metabolomics to foster collaboration and exploit synergies between different application domains.
+
+Main CompMS Home Page: [CompMS Home Page](http://compms.org/)
+
+Upcoming Activities:
+- Bioinformatics Hub at ASMS 2016
+- Bioinformatics Hub at World HUPO 2016 in Taipei
+
