@@ -2,7 +2,7 @@
 
 ## Overview
 
-Slide by Henning Hermjakob to introduce the problem.
+[Slide by Henning Hermjakob to introduce the problem.] (https://github.com/CompMS/Overview/blob/master/privacyInProteomics-hhe.pdf)
 
 Essentially, proteomics data is currently not considered as having privacy issue (goes as far as FASTA databases derived from personal sequencing, which are not considered an issue today)!
 
