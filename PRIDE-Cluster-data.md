@@ -3,7 +3,7 @@
 ## Overview
 Link to presentation on PRIDE Cluster by Juan Antonio Vizcaíno.
 
-PRIDE Cluster combines similar spectra from across PRIDE, and delivers three types of clusters:
+[PRIDE Cluster](http://www.ebi.ac.uk/pride/cluster/) combines similar spectra from across PRIDE, and delivers three types of clusters:
 * clusters that contain only identified spectra
 * clusters that contain a mixture of identified and unidentified spectra
 * clusters that contain only unidentified spectra
