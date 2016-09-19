@@ -6,9 +6,11 @@
 
 Essentially, proteomics data is currently not considered as having privacy issue (goes as far as FASTA databases derived from personal sequencing, which are not considered an issue today)!
 
-Also, current data is not interpreted in full, most notably, modification patterns or single aminoacid polymorphisms (SAAPs) are typically left unidentified. If we however, tomorrow have a new tool that can identify these, all existing data sets become retroactively privacy sensitive.
+But two recent papers have highlighted that privacy issues can occur for proteomics data: [Li _et al_, 2016](http://www.ncbi.nlm.nih.gov/pubmed/?term=27595046) and [Parker _et al_, 2016](http://www.ncbi.nlm.nih.gov/pubmed/?term=27603779%5Buid%5D).
 
-The best possible approach right now, is to be aware of possible future risks, and start asking for broad consent, modelled on how this is done for genomics.
+Also, current MS proteomics data is not interpreted in full. Most notably, modification patterns or single aminoacid polymorphisms (SAAPs) are typically left unidentified. If we however, tomorrow have a new tool that can identify these, existing data sets might become retroactively privacy sensitive.
+
+The best possible approach right now, is to be aware of possible future risks, and start asking for broad consent, modelled on how this is done for genomics. This will prepare the field for future emerging risks.
 
 HUPO should start spreading awareness about this, and work with clinicians, ethicists, and expertise from genomics, to come up with consent forms.
 
