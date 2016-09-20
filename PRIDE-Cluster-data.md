@@ -1,7 +1,8 @@
 # PRIDE Cluster data use and re-use
 
 ## Overview
-Link to presentation on PRIDE Cluster by Juan Antonio Vizcaíno.
+[Link to presentation on PRIDE Cluster by Juan Antonio Vizcaíno.]
+(http://www.slideshare.net/JuanAntonioVizcaino/pride-cluster-presentation)
 
 [PRIDE Cluster](http://www.ebi.ac.uk/pride/cluster/) combines similar spectra from across PRIDE, and delivers three types of clusters:
 * clusters that contain only identified spectra
