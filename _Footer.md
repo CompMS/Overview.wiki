@@ -1,1 +1,1 @@
-Visit us at https://github.com/HUPO-PSI/qcML-development and http://www.psidev.info/groups/quality-control
+Visit us at http://compms.org/ 
