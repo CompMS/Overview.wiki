@@ -21,8 +21,6 @@ if you want to meet someone and talk bioinformatics related stuff
 outside the scheduled time slots. We'll have white boards/flip charts, 
 but most likely neither beamer nor pizza. 
 
-
-
 ### Tuesday June 26th:  12:00 - 1:20
 TBA
 
@@ -36,3 +34,9 @@ TBA
 ### Attending Organizers and confirmed Participants
 * TBA
 * All others are welcome!
+
+### The CompMS initiative 
+The Bioinformatics hub is brought to you by the [CompMS](http://compms.org/) initiative, which aims to exploit 
+synergies between different application domains, in particular proteomics and metabolomics.
+We are a joint initiative of the [ISCB](http://www.iscb.org/) Community of Special Interest Computational Mass Spectrometry 
+([CoSI CompMS](http://cosi.iscb.org/wiki/CompMS:Home)) with the HUPO Computational Mass Spectrometry Initiative ([HUPO CompMS](https://hupo.org/hupo-sponsored-initiatives)) and the Task group "Computational Mass Spectrometry" of the Metabolomics Society.
