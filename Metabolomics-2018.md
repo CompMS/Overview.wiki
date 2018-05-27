@@ -39,4 +39,4 @@ TBA
 The Bioinformatics hub is brought to you by the [CompMS](http://compms.org/) initiative, which aims to exploit 
 synergies between different application domains, in particular proteomics and metabolomics.
 We are a joint initiative of the [ISCB](http://www.iscb.org/) Community of Special Interest Computational Mass Spectrometry 
-([CoSI CompMS](http://cosi.iscb.org/wiki/CompMS:Home)) with the HUPO Computational Mass Spectrometry Initiative ([HUPO CompMS](https://hupo.org/hupo-sponsored-initiatives)) and the Task group "Computational Mass Spectrometry" of the Metabolomics Society.
+([CoSI CompMS](https://www.iscb.org/iscb-cosis)) with the HUPO Computational Mass Spectrometry Initiative ([HUPO CompMS](https://hupo.org/hupo-sponsored-initiatives)) and the Task group "Computational Mass Spectrometry" of the [Metabolomics Society](http://metabolomicssociety.org/board/scientific-task-groups/computational-mass-spectrometry-task-group).
