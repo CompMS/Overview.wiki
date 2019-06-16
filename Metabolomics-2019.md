@@ -23,8 +23,9 @@ but most likely neither beamer nor pizza.
 
 ---
 ### Attending Organizers and confirmed Participants
-* TBA
-* All others are welcome!
+* Ralf Weber, Egon Willighagen,  Johannes Rainer, Steffen Neumann, 
+Justin van der Hooft, Michael Witting, Reza Salek and others!
+* Everyone else welcome!
 
 ### The CompMS initiative 
 The Bioinformatics hub is brought to you by the [CompMS](http://compms.org/) initiative, which aims to exploit 
