@@ -6,9 +6,10 @@ Main CompMS Home Page: [CompMS Home Page](http://compms.org/)
 
 Upcoming Activities:
 - [Bioinformatics Hub at ASMS 2024 in Anaheim](https://github.com/CompMS/Overview/wiki/ASMS-2024)
-- [Google Summer of Code 2017](https://github.com/CompMS/Overview/wiki/GSoC-2017)
+
 
 
 Links to Past Activities:
+- [Google Summer of Code 2017](https://github.com/CompMS/Overview/wiki/GSoC-2017)
 - Bioinformatics Hub at ASMS 2016
 - [Bioinformatics Hub at World HUPO 2016 in Taipei](https://github.com/CompMS/Overview/wiki/HUPO-2016)
