@@ -5,7 +5,7 @@ The Computational Mass Spectrometry initiative aims to bring together computatio
 Main CompMS Home Page: [CompMS Home Page](http://compms.org/)
 
 Upcoming Activities:
-- [Bioinformatics Hub at World HUPO 2017 in Dublin](https://github.com/CompMS/Overview/wiki/HUPO-2017)
+- [Bioinformatics Hub at ASMS 2024 in Anaheim](https://github.com/CompMS/Overview/wiki/ASMS-2024)
 - [Google Summer of Code 2017](https://github.com/CompMS/Overview/wiki/GSoC-2017)
 
 
