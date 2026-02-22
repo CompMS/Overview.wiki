@@ -6,4 +6,4 @@ Main CompMS Home Page: [CompMS Home Page](http://compms.org/)
 
 Upcoming activities:
 
-- [Bioinformatics Hub at ASMS 2025 in Baltimore](https://github.com/CompMS/Overview/wiki/ASMS-2025) 
+- [Informatics Hub at ASMS 2026 in San Diegohttps://github.com/CompMS/Overview/wiki/ASMS-2026)
